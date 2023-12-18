@@ -1,5 +1,3 @@
-# Sprendžiamo uždavinio aprašymas
-
 # Sistemos paskirtis
 
 Projekto tikslas – Suteikti žmogui platformą, kurioje jis galėtų rezervuoti staliukus restorane. Taip pat palengvinti darbą administratoriui, kuriam nereikėtų pačiam valdyti staliukų rezervacijas ir patikrinti jų užimtumą.
