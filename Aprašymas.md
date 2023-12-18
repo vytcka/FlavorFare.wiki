@@ -1,13 +1,3 @@
-INFORMATIKOS FAKULTETAS
-
-T120B165 Saityno taikomųjų programų projektavimas
-
-Projekto „FlavorFare“ ataskaita
-
-KAUNAS 2023
-
-Turinys
-
 # Sprendžiamo uždavinio aprašymas
 
 # Sistemos paskirtis
